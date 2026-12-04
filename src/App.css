@@ -1,19 +1,59 @@
-  .App {
+.App {
  body {
  background-color: #F9F7FE;
  font-family: Arial, Helvetica, sans-serif,"Valley Sans";
  font-weight: 400;
  font-style: normal;
-
  }
 
+ .Header {
+  margin-bottom: 20px;
+  padding: 20px 0;
+  border-bottom:1px solid #f9f7fe;
+}
+
+.Header nav {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.city-link {
+  background: none;
+  border: none;
+  color: #0066cc;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.city-link:hover {
+  text-decoration: underline;
+}
+
+
 .container {
-
+  background: white;
+  max-width: 550px;
+  display:block;
+  margin: 30px auto;
+  padding: 30px;
+  border: 1px solid #dadde1;
+  border-radius: 10px;
 }
 
-
-.weather-footer {
-font-size: 14px;
-
+.Footer {
+ font-size: 13px;
+ text-align:center;
 }
+
+.Footer a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+.Footer a:hover {
+  text-decoration: underline;
+}
+
 }

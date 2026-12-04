@@ -1,55 +1,60 @@
 
-.weather {
-  background: white;
-  max-width: 600px;
-  display:block;
-  margin: 30px auto;
-  padding: 30px;
-  border: 1px solid #dadde1;
-  border-radius: 10px;
+.Weather {
+ background-color:white;
 }
 
-.weather h2 {
+.Weather h2 {
   font-size: 38px;
   font-weight: 700;
-  margin: 30px 0 10px;
+  margin: 10px 0 5px 0;
   text-align:left;
+  color:rgb(135, 135, 135);
 }
 
 .weather_info {
-  color:#BFBDC6;
+  color: rgb(135, 135, 135);
   font-size: 16px;
-  font-weight: 500;
+  font-weight: 400;
   display:flex;
   flex-direction: row;
   align-items:center;
   justify-content:space-between;
- 
 }
-.weather li {
-  color:#BFBDC6;
+
+.Weather li {
+  color:rgb(135, 135, 135);
   font-size: 16px;
   font-weight: 500;
+  list-style:none;
+  margin:0;
 }
 
 .weather_info_details {
   display:flex;
   flex-direction:row;
   justify-content: flex-start;
-  margin-top:30px;
+  margin-top:20px;
 }
 
 .weather_info_details img {
-  width:60px;
-  height:60px;
+  width:70px;
+  height:70px;
+  line-height:35px;
 }
 
-.weather_details li {
-  color:#b4b4b8;
+.Weather_info li {
+  color:rgb(135, 135, 135);
   font-size: 16px;
   font-weight: 500; 
   text-align:left;
   margin:0;
+  list-style:none;
+}
+
+.weather_info_details ul,
+.Weather ul {
+  margin:0;
+  padding:0;
 }
 
 .SearchCity form {
@@ -59,17 +64,18 @@
   width: 100%;
 }
 
-.SearchCity .inputbox {
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
-  flex: 1;
-  height: 50px;
-  padding: 0 20px;
+.inputbox {
+  box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.08);
+  flex:1;
+  height: 45px;
+  padding: 0 20px 0 10px;
   border: none;
   border-radius: 6px;
   background-color: #f9f7fe;
   color: #272142;
   font-size: 16px;
   outline: none;
+  margin: 0 10px 0 0;  
 }
 
 .inputbox:placeholder {
@@ -82,32 +88,31 @@
   border-radius: 6px;
   border: none;
   background: #0066cc;
-  font-weight:600;
+  font-weight:500;
   color:white;
-  font-size:15px;
-  margin: 5px;
-  height:50px;
+  font-size:14px;
+  margin: 3px;
+  height:45px;
 }
 
 .current_button {
   background:#198754;
 }
 
-
 .temperature h1{
-  color:#878787;
+  color:#212121;
   font-size: 80px;
-  font-weight: 400;
-  font-weight: 700;
+  font-weight: 500;
+
 }
 
 .temperature h3 {
   color: #212121;
-  font-size: 28px;
+  font-size: 20px;
   font-weight: 400;
   position: relative;
-  top: -70px;
-  right: -55px;
+  top: -85px;
+  right: -85px;
 }
 
 
