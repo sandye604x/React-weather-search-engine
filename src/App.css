@@ -1,0 +1,19 @@
+  .App {
+ body {
+ background-color: #F9F7FE;
+ font-family: Arial, Helvetica, sans-serif,"Valley Sans";
+ font-weight: 400;
+ font-style: normal;
+
+ }
+
+.container {
+
+}
+
+
+.weather-footer {
+font-size: 14px;
+
+}
+}

@@ -1,0 +1,116 @@
+
+.weather {
+  background: white;
+  max-width: 600px;
+  display:block;
+  margin: 30px auto;
+  padding: 30px;
+  border: 1px solid #dadde1;
+  border-radius: 10px;
+}
+
+.weather h2 {
+  font-size: 38px;
+  font-weight: 700;
+  margin: 30px 0 10px;
+  text-align:left;
+}
+
+.weather_info {
+  color:#BFBDC6;
+  font-size: 16px;
+  font-weight: 500;
+  display:flex;
+  flex-direction: row;
+  align-items:center;
+  justify-content:space-between;
+ 
+}
+.weather li {
+  color:#BFBDC6;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.weather_info_details {
+  display:flex;
+  flex-direction:row;
+  justify-content: flex-start;
+  margin-top:30px;
+}
+
+.weather_info_details img {
+  width:60px;
+  height:60px;
+}
+
+.weather_details li {
+  color:#b4b4b8;
+  font-size: 16px;
+  font-weight: 500; 
+  text-align:left;
+  margin:0;
+}
+
+.SearchCity form {
+  display: flex;
+  margin: 7px;
+  align-items:center;
+  width: 100%;
+}
+
+.SearchCity .inputbox {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  flex: 1;
+  height: 50px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #f9f7fe;
+  color: #272142;
+  font-size: 16px;
+  outline: none;
+}
+
+.inputbox:placeholder {
+   color: #a9a6b3;
+}
+
+.search_button, 
+.current_button {
+  padding: 0 18px;
+  border-radius: 6px;
+  border: none;
+  background: #0066cc;
+  font-weight:600;
+  color:white;
+  font-size:15px;
+  margin: 5px;
+  height:50px;
+}
+
+.current_button {
+  background:#198754;
+}
+
+
+.temperature h1{
+  color:#878787;
+  font-size: 80px;
+  font-weight: 400;
+  font-weight: 700;
+}
+
+.temperature h3 {
+  color: #212121;
+  font-size: 28px;
+  font-weight: 400;
+  position: relative;
+  top: -70px;
+  right: -55px;
+}
+
+
+
+
+
