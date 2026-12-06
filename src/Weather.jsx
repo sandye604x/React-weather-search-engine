@@ -1,5 +1,7 @@
 import React, { useState } from "react";
 import "./Weather.css";
+import FormatDate from "./FormatDate";
+import WeatherTemperature from "./WeatherTemperature";
 import axios from "axios";
 
 export default function Weather() {
@@ -8,9 +10,12 @@ export default function Weather() {
   const [loaded, setLoaded] = useState(false);
 
    function showWeather(response) {
+    console.log(response.data.time);
+
     setLoaded(true);
     setWeatherData({
       city: response.data.city,
+      date:new Date(response.data.time * 1000),
       temperature: response.data.temperature.current,
       humidity: response.data.temperature.humidity,
       wind: response.data.wind.speed,
@@ -48,8 +53,6 @@ export default function Weather() {
     </div>
     );
 
-    let daytime = new Date();
-
 
     if (loaded && weatherData) {
         return (
@@ -58,13 +61,14 @@ export default function Weather() {
 
         <h2>{weatherData.city}</h2>
         <ul>
-            <li>{formatDate(daytime)}</li>
+            <li><FormatDate date={weatherData.date} /></li>
             <li>{weatherData.description}</li>
         </ul>
         <div className="weather_info">
             <div className="weather_info_details">
               <img src={weatherData.icon} alt={weatherData.description} />
-              <span className="temperature"><h1>{Math.round(weatherData.temperature)}</h1><h3>℃/℉</h3></span>  
+              <WeatherTemperature celsius= {weatherData.temperature} />
+             
             </div>
                 <ul>
                  <li>Humidity: {weatherData.humidity}%</li>
@@ -76,32 +80,6 @@ export default function Weather() {
     
 } else {
     return form;
-}
-
-function formatDate(currentdaytime) {
-  let days = ["Sunday",
-    "Monday",
-    "Tuesday",
-    "Wednesday",
-    "Thursday",
-    "Friday",
-    "Saturday",
-];
- let day = days[currentdaytime.getDay()];
-
- let hours = currentdaytime.getHours();
- let minutes = currentdaytime.getMinutes();
-
- if (hours <10) {
-    hours = `0${hours}`;
-}
-
- if (minutes <10) {
-    minutes = `0${minutes}`;
-}
- let time = `${hours}:${minutes}`;
-
-  return `${day} ${time}`;
 }
 
 }

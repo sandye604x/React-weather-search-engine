@@ -37,12 +37,12 @@
   flex-direction:row;
   justify-content: flex-start;
   align-items:center;
-  margin-right:50px;
+  margin-right:80px;
 }
 
 .weather_info_details img {
-  width:70px;
-  height:70px;
+  width:80px;
+  height:80px;
   line-height:30px;
 }
 
@@ -113,7 +113,7 @@
 
 .temperature h3 {
   color: #212121;
-  font-size: 20px;
+  font-size: 16px;
   font-weight: 400;
   position: relative;
   top: 20px;
