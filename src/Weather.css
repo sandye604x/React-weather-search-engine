@@ -6,7 +6,7 @@
 .Weather h2 {
   font-size: 38px;
   font-weight: 700;
-  margin: 10px 0 5px 0;
+  margin: 10px 0 0 0;
   text-align:left;
   color:rgb(135, 135, 135);
 }
@@ -16,45 +16,45 @@
   font-size: 16px;
   font-weight: 400;
   display:flex;
-  flex-direction: row;
-  align-items:center;
-  justify-content:space-between;
+  flex-direction:row;
+}
+
+.Weather ul {
+  margin-left:0;
+  padding-left: 0;
 }
 
 .Weather li {
   color:rgb(135, 135, 135);
   font-size: 16px;
-  font-weight: 500;
+  font-weight: 400;
   list-style:none;
-  margin:0;
+  text-align:left;
 }
 
 .weather_info_details {
   display:flex;
   flex-direction:row;
   justify-content: flex-start;
-  margin-top:20px;
+  align-items:center;
+  margin-right:50px;
 }
 
 .weather_info_details img {
   width:70px;
   height:70px;
-  line-height:35px;
+  line-height:30px;
+}
+
+.weather_info ul {
+  margin:25px 0 0 0;
 }
 
 .Weather_info li {
   color:rgb(135, 135, 135);
   font-size: 16px;
   font-weight: 500; 
-  text-align:left;
-  margin:0;
   list-style:none;
-}
-
-.weather_info_details ul,
-.Weather ul {
-  margin:0;
-  padding:0;
 }
 
 .SearchCity form {
@@ -99,11 +99,16 @@
   background:#198754;
 }
 
+.temperature {
+  display:flex;
+  align-items:flex-start;
+}
+
 .temperature h1{
   color:#212121;
   font-size: 80px;
   font-weight: 500;
-
+  margin:0;
 }
 
 .temperature h3 {
@@ -111,8 +116,9 @@
   font-size: 20px;
   font-weight: 400;
   position: relative;
-  top: -85px;
-  right: -85px;
+  top: 20px;
+  right: -10px;
+  margin:0;
 }
 
 

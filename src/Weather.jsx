@@ -65,10 +65,10 @@ export default function Weather() {
             <div className="weather_info_details">
               <img src={weatherData.icon} alt={weatherData.description} />
               <span className="temperature"><h1>{Math.round(weatherData.temperature)}</h1><h3>℃/℉</h3></span>  
-        </div>
+            </div>
                 <ul>
-                 <li>Humidity:{weatherData.humidity}%</li>
-                 <li>Wind:{weatherData.wind}km/h</li>
+                 <li>Humidity: {weatherData.humidity}%</li>
+                 <li>Wind: {weatherData.wind}km/h</li>
                 </ul>
             </div>
         </div> 
